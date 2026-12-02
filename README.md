@@ -10,13 +10,7 @@ $$
 
 for which every fibre moves in a pencil. Together with the general lower bound, this shows that the minimum degree, taken over all genus-two curves and connected Prill-exceptional covers, is five.
 
-This is an absolute minimum, not a uniform one. The degree-five locus in $\mathcal M_2$ is nonempty and proper, and every irreducible component has dimension one or two. Hence a general genus-two curve has no degree-five example. The minimum degree valid for every genus-two curve therefore satisfies
-
-$$
-6\le d_{\mathrm{unif}}(2)\le 8.
-$$
-
-Degrees six and seven remain open in the current note.
+This is an absolute minimum, not a uniform one. The degree-five locus in $\mathcal M_2$ is nonempty and proper, and every irreducible component has dimension one or two. Hence a general genus-two curve has no degree-five example. The uniform minimum over smooth complex genus-two curves is **eight**. Corollary 1.3 of the original note gives a degree-eight cover for every curve. The [subsequent lower-bound argument and reproducible certificates](verification/uniform-degree-eight/README.md) exhibit the obstruction to degrees at most seven on a general curve. The finite computation covers every connected topological cover in degrees two through seven.
 
 ## Files
 
