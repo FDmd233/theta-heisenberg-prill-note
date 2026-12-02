@@ -12,6 +12,8 @@ for which every fibre moves in a pencil. Together with the general lower bound, 
 
 This is an absolute minimum, not a uniform one. The degree-five locus in $\mathcal M_2$ is nonempty and proper, and every irreducible component has dimension one or two. Hence a general genus-two curve has no degree-five example. The uniform minimum over smooth complex genus-two curves is **eight**. Corollary 1.3 of the original note gives a degree-eight cover for every curve. The [subsequent lower-bound argument and reproducible certificates](verification/uniform-degree-eight/README.md) exhibit the obstruction to degrees at most seven on a general curve. The finite computation covers every connected topological cover in degrees two through seven.
 
+Over every algebraically closed field of odd characteristic the degree-eight construction specializes with geometric Galois closure of order 32. The uniform minimum equals eight outside a finite set of primes. [Specialization argument and scope](verification/uniform-degree-eight/positive-characteristic.md).
+
 ## Files
 
 - `theta_heisenberg_prill_note.pdf` -- compiled note.
