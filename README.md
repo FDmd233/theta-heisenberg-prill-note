@@ -40,7 +40,7 @@ gap -q a5_genus2_mcg_boundary_certificate.g
 
 ## Scope
 
-The degree-five result states that the generalized theta divisor contains the Abel curve, exactly as required by the Prill condition. It does **not** assert vanishing over all of $\operatorname{Pic}^1(C)$, and it does not by itself produce a Putman--Wieland counterexample.
+The degree-five result states that the generalized theta divisor contains the Abel curve, exactly as required by the Prill condition. It does **not** assert vanishing over all of $\mathrm{Pic}^1(C)$, and it does not by itself produce a Putman--Wieland counterexample.
 
 ## AI assistance
 

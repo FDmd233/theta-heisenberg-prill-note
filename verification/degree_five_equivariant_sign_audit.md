@@ -14,7 +14,7 @@ $\sigma(x,y)=(\zeta x,y)$, where $\zeta^5=1$ is
 primitive, and write $\chi(\sigma)=\zeta$.
 The fixed points are $(0,\pm i)$ and infinity. Local
 parameters give tangent multipliers $\zeta,\zeta,\zeta^2$.
-The canonical differentials $dx/y,x\,dx/y$ have
+The canonical differentials $`dx/y,x\,dx/y`$ have
 characters $\chi,\chi^2$, respectively, so
 
 ```math
@@ -40,7 +40,7 @@ with the exact index $-1$ for $K_{\mathbb P^1}$.
 For every $1\le k\le4$, the trace is
 
 ```math
-\operatorname{Tr}\bigl(\sigma^k\mid
+\mathrm{Tr}\bigl(\sigma^k\mid
  H^0(C,K_C\otimes W_\rho)\bigr)
 =-\left(\frac{2\zeta^k}{1-\zeta^k}
        +\frac{\zeta^{2k}}{1-\zeta^{2k}}\right)
