@@ -1,9 +1,10 @@
 name: Retain published PDF for independent visual QA
 on:
   push:
-    branches: [main]
+    branches: [main, 'research-revision/formulas-20261203']
     paths:
       - '.github/workflows/published-pdf-visual-qa.yml'
+      - 'verification/**'
       - 'theta_heisenberg_prill_note.pdf'
   workflow_dispatch:
 
@@ -22,6 +23,9 @@ jobs:
           set -euo pipefail
           test -s 'theta_heisenberg_prill_note.pdf'
           sha256sum 'theta_heisenberg_prill_note.pdf'
+      - name: Verify uniform-degree supplement checksums
+        working-directory: verification/uniform-degree-eight
+        run: sha256sum --strict -c SHA256SUMS
       - name: Retain exact published PDF bytes
         uses: actions/upload-artifact@v4
         with:

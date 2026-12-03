@@ -13,7 +13,7 @@ for n in 2 3 4 5 6 7; do
   cmp "verify_n$n.json" "logs/root_n$n.json"
 done
 ```
-The script SHA-256 is c792c9732b32612b626fbaea802eca1f8708e063d21b5671ddd903d699135157. The run was independently repeated on the Dot cloud computer. The exact numbers of cells are 4, 11, 81, 253, 2285, 9729. The numbers of connected transitive blocks in the *witness graph* are 1, 2, 9, 9, 48, 27. They need not be the exact full mapping-class orbit counts, and the proof does not require that.
+The script SHA-256 is c792c9732b32612b626fbaea802eca1f8708e063d21b5671ddd903d699135157. The computation was independently repeated. The exact numbers of cells are 4, 11, 81, 253, 2285, 9729. The numbers of connected transitive blocks in the *witness graph* are 1, 2, 9, 9, 48, 27. They need not be the exact full mapping-class orbit counts, and the proof does not require that.
 
 ### Why this covers every state
 
@@ -28,7 +28,12 @@ Here pair (a,b) is packed as a*n!+b. On an oriented commuting permutation repres
 ## From certificates to the lower bound
 
 The finite unitary augmentation V of a transitive permutation local system has V^G=0. On the separating nodal limit with one marked general point on the second elliptic component, the central section space is U1=V^(first handle): the degree-one evaluation on the second elliptic component at the node is an isomorphism. The first-order plumbing map is a nonzero scalar times
-`P_U1 sum_χ λ_χ(P) P_χ | U1`.
+
+```math
+P_{U_1}\left(\sum_\chi\lambda_\chi(P)P_\chi\right)\big|_{U_1}.
+```
+
+Here $P_{U_1}$ and $P_\chi$ are the orthogonal projections onto $U_1$ and onto the second-handle character subspace for $\chi$, respectively.
 Here λ_χ is the first jet of the normalized section of the corresponding torsion line with the point twist, relative to the normalized canonical section of O(P); λ_1=0. The nontrivial λ_χ have distinct simple poles as P varies. The trace has a genuine pole when U1≠0 because at least one nontrivial eigenspace has nonzero projection of U1 (the two invariant spaces intersect in zero). In flat local frames and xy=t this follows directly from the t/x principal part and Serre duality on the first elliptic component. Thus h0 on some smoothings is less than dim(U1); if dim(U1)=0 use semicontinuity. This argument only needs V^G=0, so applies to reducible augmentations too. Consequently the at-most-one-invariant certificates rule out universal Prill exceptionality on degrees 2–7 (except the three indicated blocks); degree 1 is immediately impossible.
 
 On the three exceptional blocks the augmentation is stable orthogonal rank six. If it has a section at every point but its generic dimension is one, the mod-two index at six Weierstrass points forces at least six jumps when w2=0. In contrast, for F=K⊗V* its rank-five evaluation image I has a line kernel A⁻¹. The minimal constant span of this relation must have dimension ≥4: stability bounds degree of the partial image by twice its rank minus one, while 2 or 3 sections of A need degree at least 2 or 4, respectively. A constant relation is impossible. Thus deg A≥5. The saturated rank-five image has degree ≤9; the torsion cokernel length, dominating the total jumps, is at most 4. Contradiction. Therefore under Prill exceptionality all sections have dimension ≥2. The two-invariant separating certificate forces a dimension <2 at some smooth curve and point, ruling out Prill there as well. Only this implication is needed; no equality or other rank–corank bound is needed for the exceptional blocks.
