@@ -2,7 +2,7 @@
 
 This repository contains the note *Theta--Heisenberg Untwisting, Uniform Prill Covers, and Abelian Brill--Noether Blocks*.
 
-Its genus-two construction gives a connected degree-five étale cover of
+Over $\mathbb C$, the genus-two construction gives a connected degree-five étale cover of
 
 $$
 C:\quad y^2=x^5-1
@@ -10,7 +10,9 @@ $$
 
 for which every fibre moves in a pencil. Together with the general lower bound, this shows that the minimum degree, taken over all genus-two curves and connected Prill-exceptional covers, is five.
 
-This is an absolute minimum, not a uniform one. The degree-five locus in $\mathcal M_2$ is nonempty and proper, and every irreducible component has dimension one or two. Hence a general genus-two curve has no degree-five example. The uniform minimum over smooth complex genus-two curves is **eight**. Corollary 1.3 of the original note gives a degree-eight cover for every curve. The [subsequent lower-bound argument and reproducible certificates](verification/uniform-degree-eight/README.md) exhibit the obstruction to degrees at most seven on a general curve. The finite computation covers every connected topological cover in degrees two through seven.
+This is an absolute minimum, not a uniform one. The degree-five locus in $\mathcal M_2$ is nonempty and proper, and every irreducible component has dimension one or two. Hence a general genus-two curve has no degree-five example. The uniform minimum over smooth complex genus-two curves is **eight**: for every such curve there is a connected degree-eight étale cover for which every fibre divisor has at least two sections.
+
+The [archived manuscript](theta_heisenberg_prill_note.pdf) proves the upper bound in Corollary 1.3 and records only $6\le d_{\mathrm{unif}}(2)\le8$ in (6.48). The [later supplement](verification/uniform-degree-eight/README.md) proves the matching lower bound by combining exhaustive finite certificates in degrees two through seven with the geometric argument for a general curve. The computation alone does not prove the lower bound.
 
 Over every algebraically closed field of odd characteristic the degree-eight construction specializes with geometric Galois closure of order 32. The uniform minimum equals eight outside a finite set of primes. [Specialization argument and scope](verification/uniform-degree-eight/positive-characteristic.md).
 

@@ -2,6 +2,8 @@
 
 Result: the least degree that works for every smooth complex genus-two curve is 8. The cover must be connected and finite étale, and every fibre divisor must have at least two independent sections. This is the uniform minimum, not the minimum over individual special curves, and not a Putman–Wieland conclusion.
 
+The [archived manuscript](../../theta_heisenberg_prill_note.pdf), Corollary 1.3, gives the degree-eight upper bound; its (6.48) leaves degrees six and seven undecided. This supplement proves the missing lower bound. The archived PDF and its source are unchanged.
+
 ## Reproduce the finite computation
 
 Use Node.js (no packages):
@@ -31,7 +33,9 @@ Here λ_χ is the first jet of the normalized section of the corresponding torsi
 
 On the three exceptional blocks the augmentation is stable orthogonal rank six. If it has a section at every point but its generic dimension is one, the mod-two index at six Weierstrass points forces at least six jumps when w2=0. In contrast, for F=K⊗V* its rank-five evaluation image I has a line kernel A⁻¹. The minimal constant span of this relation must have dimension ≥4: stability bounds degree of the partial image by twice its rank minus one, while 2 or 3 sections of A need degree at least 2 or 4, respectively. A constant relation is impossible. Thus deg A≥5. The saturated rank-five image has degree ≤9; the torsion cokernel length, dominating the total jumps, is at most 4. Contradiction. Therefore under Prill exceptionality all sections have dimension ≥2. The two-invariant separating certificate forces a dimension <2 at some smooth curve and point, ruling out Prill there as well. Only this implication is needed; no equality or other rank–corank bound is needed for the exceptional blocks.
 
-There are finitely many topological covers in the given degrees. Each Prill locus is closed (proper family of point-twist jump loci) and is proper by its certificate; their finite union cannot cover genus-two Teichmüller space. Thus a curve exists with no such cover of degree ≤7. The existing theta–Heisenberg cover (degree-four induction of the Raynaud support block, followed by an étale double removing the exact two-torsion) gives the degree-eight cover for every curve.
+Fix a connected topological cover of degree at most seven and vary the marked complex structure over genus-two Teichmüller space $T$. Write $\pi:\mathcal C\to T$ for the universal target curve. The points $(t,x)$ for which the corresponding fibre divisor on the covering curve has at least two sections form a closed analytic subset $J\subseteq\mathcal C$, by semicontinuity for the line bundle obtained by pulling back the relative diagonal. The all-points Prill locus is $T\setminus\pi(\mathcal C\setminus J)$. It is closed because the smooth map $\pi$ is open. If it contained a nonempty open set $U$, then $J$ would contain $\pi^{-1}(U)$ and hence all of the connected complex manifold $\mathcal C$, contrary to the preceding construction of a bad point. Thus each locus is closed and nowhere dense. There are only finitely many topological cover types in the relevant degrees, so their loci do not cover $T$.
+
+The same jump-locus argument applies algebraically on the Hurwitz stack of connected finite étale covers of each fixed degree. The relative target curve is smooth, so the all-points Prill locus is closed. Its image in the moduli space of smooth genus-two curves is closed by the proper Hurwitz projection (equivalently, use the finite map on coarse spaces; see [Abramovich–Corti–Vistoli, Corollary 3.0.5](https://arxiv.org/pdf/math/0106211#page=11)). The marked argument shows that the finite union of these images is proper. Thus a general complex genus-two curve has no such cover of degree at most seven. Corollary 1.3 of the original manuscript gives a connected degree-eight cover for every curve.
 
 ## Original work and exact dependency
 
