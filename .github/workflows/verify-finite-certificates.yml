@@ -1,0 +1,50 @@
+name: Reproduce finite Prill certificates
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-finite-certificates.yml'
+      - 'SHA256SUMS'
+      - 'c5_degree5_character_check.py'
+      - 'verification/uniform-degree-eight/**'
+  pull_request:
+    paths:
+      - '.github/workflows/verify-finite-certificates.yml'
+      - 'SHA256SUMS'
+      - 'c5_degree5_character_check.py'
+      - 'verification/uniform-degree-eight/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  finite-prill-certificates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check the note and certificate manifests
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum --strict --check SHA256SUMS
+          (cd verification/uniform-degree-eight && sha256sum --strict --check SHA256SUMS)
+      - name: Reproduce the degree-five matrix and character check
+        run: python3 c5_degree5_character_check.py
+      - name: Recompute the degree-two through degree-seven certificates
+        working-directory: verification/uniform-degree-eight
+        shell: bash
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d)
+          trap 'rm -rf "$work"' EXIT
+          for n in 2 3 4 5 6 7; do
+            node prill-check.js "$n" 12 > "$work/root_n$n.json"
+            cmp "$work/root_n$n.json" "logs/root_n$n.json"
+            printf 'Degree %s: reproduced the committed certificate\n' "$n"
+          done
