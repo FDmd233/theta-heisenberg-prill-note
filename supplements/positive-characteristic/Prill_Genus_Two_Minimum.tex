@@ -1,0 +1,328 @@
+\documentclass[10pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\title[Prill degrees in characteristic two]{Prill degrees of genus-two curves in characteristic two}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+
+Let \(C\) be a smooth projective connected genus-two curve over an
+algebraically closed field \(k\) of characteristic two. The
+\href{https://doi.org/10.14231/AG-2024-009}{Prill condition} on a
+connected finite \'etale cover \(q:X\to C\) is that every fibre divisor
+\(q^*c\) have at least two independent sections. Write \(d(C)\) for
+the least degree of such a cover and \(f_2(C)\) for the \(2\)-rank.
+
+\begin{theorem}
+If \(f_2(C)=0\), then \(d(C)=6\). If \(f_2(C)=2\), then \(d(C)=4\).
+If \(f_2(C)=1\), then \(d(C)\in\{5,6\}\); a quintic witness would
+have Galois closure group \(C_5\rtimes C_4\) or \(S_5\).
+\end{theorem}
+
+The sextic construction uses a cubic torsor followed by an
+Artin--Schreier double cover. In \(2\)-rank zero, the two possible
+noncyclic obstructions in small degrees are an \(A_4\) quartic and an
+\(A_5\) quintic. The first is ruled out by a pairing of principal
+parts, the second by a determinant over the diagonal.
+
+\section{The sextic and the ordinary quartic}
+
+We use two elementary properties of the genus-two theta divisor.
+For any nontrivial degree-zero line bundle \(L\),
+\[
+H^0(C,L(c))=H^1(C,L(c))=0\qquad(c\text{ general}).
+\]
+Indeed the Abel image in \(\operatorname{Pic}^1(C)\) and its translate
+by \(L\) meet properly: a principal theta divisor has trivial
+translation stabilizer, as its associated polarization homomorphism
+is an isomorphism. Riemann--Roch then gives the assertion.
+Also \(h^0(\OO_C(2c))=1\) for general \(c\), since the equation
+\(2c\sim K_C\) has finitely many solutions by finiteness of
+multiplication by \(2\) on the Jacobian.
+
+There is an order-three line bundle \(L\) for which Frobenius
+exchanges \(H^1(C,L)\) and \(H^1(C,L^{-1})\) by semilinear
+isomorphisms. To see this, write \(B=F_*\OO_C/\OO_C\) for the
+\href{https://library.slmath.org/books/Book41/files/tamagawa.pdf#page=14}{Frobenius quotient}.
+It is a line bundle of degree one: Frobenius is finite flat of
+degree two, \(1\) generates a local summand, and the degree follows
+from Euler characteristic. Thus \(D_B=\{M:h^0(B\otimes M)>0\}\)
+is a translate of theta in the Jacobian \(J\). Choose a theta
+translate \(H\) through \(0\) distinct from \([3](D_B)\).
+The translates through \(0\) are a one-dimensional family with
+trivial stabilizer. The proper intersection \(D_B\cap[3]^{-1}H\)
+has degree \(9\Theta^2=18\); hence \(D_B\cup(-D_B)\) contains
+at most \(36\) of the \(81\) three-torsion points. Choose a nonzero
+\(L\) outside it. For \(M=L,L^{-1}\), the Frobenius quotient sequence
+tensored by \(M\) and the projection formula give an injection
+\(H^1(C,M)\to H^1(C,M^2)\), since \(h^0(B\otimes M)=0\).
+Both spaces have dimension one, by Riemann--Roch.
+
+Let \(u:U\to C\) be the cyclic cubic torsor defined by a trivialization
+of \(L^3\). It is connected because \(L\) has exact order three.
+In \(u_*\OO_U=\OO_C\oplus L\oplus L^{-1}\), Frobenius acts on the
+last two first-cohomology spaces as above. Their sum has a
+two-dimensional fixed space over \(\F_2\): in coordinates the
+equations \(x=a y^2,\ y=b x^2\) reduce to \(x=ab^2x^4\), with
+\(ab\ne0\). The
+\href{https://stacks.math.columbia.edu/tag/0A3J}{Artin--Schreier sequence}
+identifies \(H^1_{\rm et}(U,\F_2)\) with the Frobenius-fixed space
+in \(H^1(U,\OO_U)\), since \(F-1\) is surjective on \(k\).
+A nonzero class \(\eta\) in the new plane gives a connected
+\'etale double cover \(v:X\to U\). Its trace sequence
+\[
+0\longrightarrow\OO_U\longrightarrow v_*\OO_X
+  \xrightarrow{\Tr_v}\OO_U\longrightarrow0
+\]
+has extension class \(\eta\). On a trivializing \'etale chart the
+trace is addition, and a local lift of \(1\) takes values \(0,1\)
+on the two sheets. The changes of lift are the torsor cocycle.
+
+For \(D=u^*c\), the boundary of the canonical section of
+\(\OO_U(D)\) in the twisted trace sequence is the image of \(\eta\)
+in \(H^1(U,\OO_U(D))\). It lies in the two components
+\(H^1(C,L^{\pm1}(c))\), which vanish for general \(c\).
+A lift has nonzero trace and is independent of the canonical
+section pulled back to \(X\). Since \(h^0(\OO_U(D))=1\) for
+general \(c\), the dimension upstairs is then exactly two.
+Upper semicontinuity for the family of fibre divisors, the pullback
+of the diagonal in \(C\times C\), gives at least two at every \(c\).
+This proves \(d(C)\le6\).
+
+If \(C\) is ordinary, two independent Artin--Schreier classes on
+\(C\) give a connected \(V_4=(\mathbf Z/2)^2\) torsor \(q\).
+The local functions \(1,t_1,t_2\), with \(t_i\) trace-one functions
+of the two quadratic quotients, span a subbundle of \(q_*\OO_X\).
+The changes of \(t_i\) are additive constants on the sheets,
+so this bundle is an extension of \(\OO_C^{\oplus2}\) by \(\OO_C\).
+After twisting by \(\OO_C(c)\), the boundary has domain of
+dimension two and target of dimension one, by Riemann--Roch.
+A nonzero element in the kernel lifts and supplies a second section,
+at every \(c\). Thus \(d(C)\le4\) in this case.
+
+\section{Degrees two and three}
+
+In degree \(d\) the covering curve has genus \(d+1\).
+The line bundles \(q^*\OO_C(c)\) take infinitely many values: the
+norm composed with pullback on the Jacobian is multiplication by
+\(d\), a finite map. Degree one fails. A curve of genus at least
+three has at most one degree-two pencil, since two different maps
+of degree two would have birational joint image of bidegree
+\((2,2)\) in \(\mathbf P^1\times\mathbf P^1\), of arithmetic
+genus one. The degree to the joint image divides two, and the
+case of degree two gives the same pencil. This rules out degree two.
+
+On a genus-four curve without a degree-two pencil, every moving
+degree-three bundle gives a basepoint-free degree-three pencil.
+Two different such bundles give a birational joint image of
+bidegree \((3,3)\). Its arithmetic genus equals the source genus,
+so it is smooth, and adjunction identifies the tensor product of
+the two pencil bundles with the canonical bundle. This identity
+precludes three different moving degree-three bundles. If the
+curve has a degree-two pencil, it has no basepoint-free degree-three
+one, since the joint image would be birational of bidegree
+\((2,3)\), of arithmetic genus two. A moving degree-three divisor
+must then contain a fibre of the unique degree-two pencil. That
+pencil is separable: a purely inseparable degree-two map to
+\(\mathbf P^1\) in characteristic two would identify the square
+subfield of the source function field with a rational field.
+If a general fibre of the \'etale triple has such a pair, its
+map agrees with its composite with the hyperelliptic involution
+at infinitely many points. It would then factor through the
+degree-two quotient, contradicting degree three.
+
+\section{The quartic obstruction}
+
+First let \(Z\to C\) be any connected \(A_4\) Galois \'etale cover.
+Write \(u:U=Z/V_4\to C\) for its cyclic cubic quotient. Choose \(c\)
+general so that \(h^0(\OO_C(2c))=1\), and the two nontrivial
+cubic twists at \(c\) have no cohomology. Set \(D=u^*c\), so that
+\(H^0(U,\OO_U(D))=k\). The two basis characters of \(V_4\) give
+classes \(\eta_i\) in \(H^1(\OO_U)\) that are fixed by Frobenius
+and \(k\)-independent (a ratio between proportional fixed vectors
+belongs to \(\F_2\)). The generator of \(C_3=A_4/V_4\) acts on
+the character plane without invariants; its averaging idempotent
+annihilates the two classes. Thus they are in the nontrivial cubic
+cohomology and die in \(H^1(\OO_U(D))\). The twisted trace sequence
+gives functions \(t_1,t_2\) on \(Z\) with poles at most the
+pullback of \(D\), translated by the respective characters.
+
+Use the parameter from \(c\) at all three points of \(D\).
+The simple-pole coefficients \(r_i\in k^3\) are well-defined by
+deck translation. Their principal-parts boundaries are the
+classes \(\eta_i\): subtract a regular local trace-one lift on
+each chart of the quadratic quotient, and the differences of the
+resulting descended functions are the Artin--Schreier cocycle.
+The boundary \(k^3\to H^1(\OO_U)\) is \(C_3\)-equivariant and
+injective as \(h^0(\OO_U(D))=1\). The \(r_i\) form a basis of
+the sum-zero plane; the dot product on that plane is alternating
+and nondegenerate, since its orthogonal complement in \(k^3\)
+is the constant line. Consequently
+\(\sum_{y\in D}r_1(y)r_2(y)\ne0\).
+
+The functions \(1,t_1,t_2,t_1t_2\) form a basis over \(k(U)\)
+by taking deck differences. For a function with poles at most
+the pullback of \(D\), its \(t_1t_2\) coefficient is its trace to
+\(U\), a constant. If nonzero, normalize it to one. The two
+single differences then force the linear coefficients to have
+poles at most \(D\), so they are also constant. The remaining
+coefficient, a function \(h\) on \(U\), must cancel the double
+coefficients \(r_1(y)r_2(y)\), hence has poles at most \(2D\).
+But its trace to \(C\) would have a nonzero double coefficient
+at \(c\), contradicting \(h^0(\OO_C(2c))=1\). With top coefficient
+zero, the same differences force the linear coefficients to be
+constant and the remainder has poles at most \(D\), hence is
+constant. This proves that the section space upstairs is
+\(\langle1,t_1,t_2\rangle\). Modulo constants it is the
+nontrivial character plane tensored with \(k\) (via the deck
+difference map). Taking \(C_3\)-invariants leaves only constants.
+Thus no \(A_4\) quartic is Prill.
+
+Here is a second obstruction valid for every quartic whose
+Galois closure has nontrivial permutation sign, when \(f_2(C)\le1\).
+Let \(P=q_*\OO_X\), with permutation representation \(k^4\);
+write \(\mathbf1\) for the diagonal line. Over the generic point
+\(c\) of the parameter curve, any section of \(P(c)\) has constant
+trace and constant second elementary symmetric function on
+the first curve: their poles are bounded by \(c\) and \(2c\),
+respectively. Its residue \(r\) lies in the sum-zero subspace,
+and its quadratic form \(e_2(r)\) vanishes. On
+\[
+N=\{(x_i):\textstyle\sum_i x_i=0\}/\mathbf1
+\]
+the form \(e_2\) has two isotropic lines over \(\bar k\). For
+example a representative \((a,b,0,a+b)\) gives \(a^2+ab+b^2\).
+The permutation action on the three nonzero classes over \(\F_2\)
+is the action on pair partitions, with kernel \(V_4\); a
+transposition interchanges the two isotropic lines. Their
+Galois exchange over \(k(C)\) is therefore exactly the sign
+character. Nontrivial sign implies that the residue maps to zero
+in \(N\) over \(k(C)\), so it is diagonal.
+
+The kernel of \(H^1(\OO_C)\to H^1(P)\) has dimension at most one.
+Indeed it is an image of \(H^0(P/\mathbf1)\), the invariants of
+\(k^4/k\mathbf1\) under the Galois group \(G\). A class represented
+by \(v\) maps to the additive character \(g\mapsto gv-v\in k\).
+The map is injective by transitivity. Additive characters have
+\(k\)-dimension at most \(f_2(C)\), since independent binary
+characters of \(G\) pull back to independent \'etale quadratic
+classes of \(C\). By Serre duality the principal-parts boundary
+for a single point spans the line dual to canonical evaluation
+at \(c\); it is nonzero and varies nontrivially with \(c\).
+Hence the generic diagonal residue cannot have zero boundary
+in \(H^1(P)\) unless the residue itself is zero. What remains
+is a regular function, hence constant. This rules out the quartic.
+
+A transitive subgroup of \(A_4\) of degree four is \(V_4\) or
+\(A_4\), by divisibility of its order by four. The former
+requires \(2\)-rank two, since it has two independent quadratic
+quotients. Together these arguments exclude all quartics for
+\(f_2(C)\le1\).
+
+\section{The quintic obstruction}
+
+Let \(X\to C\) have \(A_5\) Galois closure \(Z\). The degree-five
+permutation action is \(\mathrm{SL}_2(\mathbf F_4)\) on
+\(\mathbf P^1(\mathbf F_4)\): the action is faithful and the
+group has order \(60\), giving the alternating subgroup of
+\(S_5\). Let \(V\) and \(W\) be the bundles on \(C\) obtained
+from the standard two-dimensional representation and its
+entrywise-square twist. The trace-zero summand \(E\) of \(q_*\OO_X\)
+is \(V\otimes W\simeq\Hom(V,W)\). Indeed the assignment
+\([v]\mapsto v\otimes v^{(2)}\) is well-defined by \(\lambda^3=1\)
+for nonzero \(\lambda\in\F_4\). The four points \((1,t)\) for
+\(t\in\F_4\) give an invertible evaluation matrix of monomials of
+degrees zero through three. The sum of their images is the
+image of \((0,1)\), since \(\sum t=\sum t^2=0,\ \sum t^3=1\).
+This identifies the kernel with the constant line. The
+determinant form identifies \(V\) with \(V^\vee\).
+
+Both bundles are stable of degree zero and have trivial
+determinant. After pullback to the connected cover \(Z\), any
+line subbundle has degree at most zero; equality would make
+its image a constant line in the trivialization, hence invariant.
+The two representations are irreducible by the distinct
+fixed lines of upper and lower unipotents. They are nonisomorphic
+by the trace of an element of order five: for a primitive
+fifth root \(\zeta\), the trace \(s=\zeta+\zeta^{-1}\) satisfies
+\(s^2+s=1\) and squares to a different value. A bundle map
+pulled back to \(Z\) is a constant matrix, so \(H^0(E)=0\).
+
+For every \(c\), a nonzero map \(V\to W(c)\) has full generic
+rank. In rank one, the quotient line of \(V\) by the saturated
+kernel has degree at least one, and the saturated image line
+in \(W(c)\) has degree at most zero, impossible. For general
+\(c\), \(H^0(\OO_C(2c))\) is one-dimensional. The determinant
+on \(\Hom(V,W(c))\) is then a scalar quadratic form vanishing
+only at zero, so this space has dimension at most one over \(k\).
+
+Suppose its generic dimension is one. On \(C\times C\), write
+\(p_1,p_2\) for the projections and \(\Delta\) for the diagonal.
+Pushing forward the diagonal exact sequence identifies
+\[
+M=p_{2*}\big(p_1^*E(\Delta)\big)
+ =\ker\big(E\otimes T_C\longrightarrow H^1(C,E)\otimes\OO_C\big).
+\]
+The equality uses \(H^0(E)=0\) and \(\OO(\Delta)|_\Delta=T_C\).
+The kernel is a line bundle, and its quotient in \(E\otimes T_C\)
+is locally free: it is the torsion-free image in the fixed
+cohomology bundle on a smooth curve. Thus its inclusion on
+every parameter fibre is nonzero and is the residue of the
+adjunction evaluation. This yields a map
+\[
+p_1^*V\otimes p_2^*M \longrightarrow p_1^*W(\Delta)
+\]
+restricting to a nonzero map on every parameter fibre, including
+the jumping fibres. Its determinant is a section of
+\(\OO(2\Delta)\otimes p_2^*(M^{-2})\). On the generic fibre it is
+a multiple of the canonical section, so its vanishing order at
+the generic point of \(\Delta\) is at least two. Dividing by the
+canonical section gives a regular section of \(p_2^*(M^{-2})\)
+on the smooth product (there are no poles in codimension one).
+It comes from the parameter curve and has no zero, since the
+fibrewise map always has full generic rank. This forces
+\(\deg M=0\). But \(M\otimes K_C\) injects into \(E\), which
+trivializes on \(Z\); thus \(\deg M\le-2\). The contradiction
+proves \(h^0(E(c))=0\) for general \(c\).
+
+For completeness, the dihedral quintic can also be excluded.
+We use the following rank-two observation. For a stable
+rank-two, degree-zero bundle \(B_0\) trivialized by an \'etale
+cover, \(h^0(B_0(c))=0\) for general \(c\). Every nonzero section
+of \(B_0(c)\) is nowhere zero by stability (a saturated line
+through the section has degree at most zero). There cannot
+be two independent sections: if their wedge vanishes identically
+choose a nontrivial linear combination vanishing at a point;
+otherwise its zero divisor is nonempty since the determinant
+has degree two, and again a combination vanishes at a point.
+If the generic dimension were one, the saturated diagonal
+kernel as above would yield an everywhere nonzero inclusion
+\(p_2^*M\hookrightarrow p_1^*B_0(\Delta)\), and a line bundle
+quotient. Its second Chern number is \(\Delta^2=-2\), as
+\(B_0\) has degree zero. The product of the first Chern classes of
+sub- and quotient lines is \(2\deg M\), so \(\deg M=-1\).
+The inclusion \(M\otimes K_C\hookrightarrow B_0\) again forces
+\(\deg M\le-2\), a contradiction. The four nontrivial
+\(C_5\)-characters in the dihedral permutation representation
+form two inverse pairs; their spans are irreducible under
+\(D_5\). Their associated rank-two bundles are stable by the
+finite-cover argument, and the observation applies.
+
+The cyclic quintic fails by the Abel-translate vanishing on its
+nontrivial eigensheaves. The five transitive quintic groups
+are \(C_5,D_5,C_5\rtimes C_4,A_5,S_5\)
+(\href{https://galoisdb.math.uni-paderborn.de/groups?deg=5&sort=center}
+{Kl\"uners--Malle}). The two not excluded above have nontrivial
+sign, hence require a quadratic quotient and positive \(2\)-rank.
+This finishes the proof of the theorem. No assertion is made
+about whether either remaining group produces a Prill quintic
+in \(2\)-rank one.
+\end{document}
+

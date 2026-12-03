@@ -1,0 +1,140 @@
+\documentclass[10pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Tr}{\operatorname{Tr}}
+\title[Sextic Prill covers in characteristic three]{Counting sextic Prill covers in characteristic three}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+Let \(C\) be a smooth projective connected genus-two curve over an
+algebraically closed field \(k\) of characteristic three. The number
+of connected \'etale Galois \(S_3\)-covers \(q:X\to C\), up to
+isomorphism over \(C\), is between \(12\) and \(15\). Every one
+satisfies \(h^0(X,\OO_X(q^*c))\ge2\) at all \(c\), with equality
+at a general \(c\). The lower bound is attained by
+\(y^2=x(x^4-1)\). If the \(3\)-rank of \(C\) is at most one, the
+number is \(15\).
+\end{theorem}
+
+\section{The number of covers}
+
+Let \(B\) be the set of six branch points of the hyperelliptic map
+\(C\to\mathbf P^1\). For a two-element subset \(T\subset B\), let
+\(U\) be the normalized biquadratic fibre product of the double
+covers branched along \(T\) and \(B\setminus T\); denote the
+elliptic quotient branched along \(B\setminus T\) by \(E_T\).
+The third quadratic quotient is \(C\), and \(u:U\to C\) is \'etale:
+each nontrivial inertia group maps isomorphically to its image in
+\(\operatorname{Gal}(C/\mathbf P^1)\) since the two branch sets
+are disjoint.
+
+The fifteen pairs \(T\) give the fifteen nontrivial two-torsion
+classes of the Jacobian. Indeed if \(T=\{a,b\}\), the cover is
+given by \(\OO_C(w_a-w_b)=\OO_C(w_a+w_b-K_C)\), where \(w_a,w_b\)
+lie over \(a,b\). Distinct pairs give distinct classes: otherwise
+their two effective degree-two divisors move in the unique
+hyperelliptic pencil, impossible for a sum of distinct ramification
+points. This gives all \(15\) as the base field is algebraically
+closed and the characteristic is not two.
+
+The involution of \(u\) has anti-invariant
+\(H^1_{\mathrm{et}}(U,\F_3)^-\) identified by pullback with
+\(H^1_{\mathrm{et}}(E_T,\F_3)\). To see this, decompose under the
+biquadratic group, whose order is invertible in \(\F_3\).
+The trivial eigenspace is the first cohomology of \(\mathbf P^1\),
+hence zero, and the three other eigenspaces are the first
+cohomologies of the three quadratic quotients (by finite
+quotient descent, using averaging). Only the elliptic quotient
+contributes to the indicated anti-invariant part, since the
+quotient branched along \(T\) has genus zero.
+
+An \(S_3\)-cover with quadratic quotient \(U\) is therefore
+equivalent to a nonzero line of this anti-invariant space.
+A nonzero class gives a connected cyclic triple, and its kernel
+is preserved by the involution of \(u\), which acts by inversion
+on the triple deck group. The composite is Galois, with group
+\(S_3\); conversely every \(S_3\)-cover gives such a line.
+Consequently there is exactly one per ordinary \(E_T\) and
+none per supersingular \(E_T\).
+
+In characteristic three a Legendre elliptic curve with parameter
+\(\lambda\) is supersingular exactly when \(\lambda=-1\), by the
+coefficient of \(x^2\) in \(x(x-1)(x-\lambda)\) in the Hasse--Witt
+formula. A given triple of points belongs to at most one
+supersingular quadruple: send the triple to \(\infty,0,1\), then
+the fourth point must be \(-1\). Thus two different supersingular
+quadruples intersect in at most two points. Their complementary
+pairs in \(B\) are pairwise disjoint, leaving at most three
+supersingular quadruples. Equality occurs on
+\(\{0,\infty,1,-1,i,-i\}\) for \(i^2=-1\): the unions of two of
+the pairs \(\{0,\infty\},\{1,-1\},\{i,-i\}\) are all supersingular
+quadruples, with the third cross-ratio
+\(\big((1-i)/(1+i)\big)^2=-1\).
+For \(3\)-rank at most one, supersingular \(E_T\) is excluded by
+\href{https://arxiv.org/pdf/math/0305334#page=15}{Faber--van der Geer, \S7.1},
+who identify the Prym with \(E_T\).
+
+\section{The fibre sections}
+
+Fix one of the covers, \(X\xrightarrow{v}U\xrightarrow{u}C\).
+Write \(u_*\OO_U=\OO_C\oplus L\), with \(L\) the nontrivial
+order-two eigensheaf. The
+\href{https://stacks.math.columbia.edu/tag/0A3J}{Artin--Schreier class}
+\(\eta\) of \(v\) maps to a nonzero element of \(H^1(C,L)\)
+inside \(H^1(U,\OO_U)\), since it is anti-invariant.
+For general \(c\), one has \(H^0(C,L(c))=H^1(C,L(c))=0\).
+Indeed the Abel theta curve and its translate by \(L\) meet
+properly (the translation stabilizer of a principal theta is
+trivial), and Riemann--Roch gives the \(H^1\) vanishing.
+With \(D=u^*c\) this gives \(H^0(U,\OO_U(D))=k\), and the image
+of \(\eta\) in \(H^1(U,\OO_U(D))\) is zero.
+
+On an \'etale trivialization of the triple torsor, let \(t\)
+take values \(0,1,2\) with \(\tau(t)=t+1\) for a deck generator
+\(\tau\). The affine functions on the sheets form an extension
+of \(\OO_U\) by \(\OO_U\), with constant functions as the subbundle
+and with extension class \(\pm\eta\) by the changes of local lift.
+Twisting by \(\OO_U(D)\) gives a lift of the canonical section:
+a meromorphic function \(t\) with poles at most \(v^*D\) and
+\(\tau(t)=t+1\). Thus \(1,t\) are independent sections. The
+diagonal family of fibre divisors gives the all-points assertion
+by upper semicontinuity.
+
+To see that these are all the sections for general \(c\), further
+require \(h^0(C,\OO_C(2c))=1\). This holds because \(2c\sim K_C\)
+only at finitely many \(c\), by finiteness of multiplication by
+two on the Jacobian. Use the same local parameter pulled back from
+\(c\) at both points of \(D\). The simple-pole coefficients of
+\(t\) agree on each triple of sheets, because \(\tau\) adds a
+constant. Their principal-parts boundary is \(\pm\eta\):
+subtract the regular local functions with values \(0,1,2\);
+the remaining functions descend, and their differences are the
+torsor cocycle. The boundary is injective because
+\(H^0(U,\OO_U(D))=k\) and is equivariant under the double
+involution. Thus the residues have the form \((r,-r)\) with
+\(r\ne0\).
+
+Write any section as \(w=b_2t^2+b_1t+h\) over \(k(U)\).
+The trace to \(U\) equals \(-b_2\) and has poles at most \(D\);
+hence \(b_2\) is constant. The identity
+\(\tau(w)-w=2b_2t+b_2+b_1\) then shows that \(b_1\) is constant.
+If \(b_2\ne0\), the function \(h\) has poles at most \(2D\)
+and has double coefficient \(-b_2r^2\) at both points.
+Its trace to \(C\) has a nonzero double coefficient
+\(-2b_2r^2\), contradicting \(h^0(C,\OO_C(2c))=1\).
+Thus \(b_2=0\), and \(h\) has poles at most \(D\), so is constant.
+This proves the exact general dimension.
+
+\smallskip
+\noindent
+This counts \(S_3\)-covers and gives a uniform degree-six upper
+bound for the \href{https://doi.org/10.14231/AG-2024-009}{Prill condition}.
+It does not decide the minimum degree in characteristic three.
+\end{document}
+

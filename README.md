@@ -16,6 +16,10 @@ The [archived manuscript](theta_heisenberg_prill_note.pdf) proves the upper boun
 
 Over every algebraically closed field of odd characteristic the degree-eight construction specializes with geometric Galois closure of order 32. The uniform minimum equals eight outside a finite set of primes. [Specialization argument and scope](verification/uniform-degree-eight/positive-characteristic.md).
 
+## Positive characteristic
+
+Two [companion notes](supplements/positive-characteristic/) treat genus two over algebraically closed fields of characteristics two and three. In characteristic two the pointwise minimum is six at 2-rank zero and four on ordinary curves; at 2-rank one it is either five or six. In characteristic three there are 12 to 15 connected étale Galois $S_3$ covers of each curve, and all satisfy the Prill condition. This gives a uniform upper bound of six in characteristic three, not a minimum. The complex results above and the archived manuscript are unchanged.
+
 ## Files
 
 - `theta_heisenberg_prill_note.pdf` -- compiled note.
